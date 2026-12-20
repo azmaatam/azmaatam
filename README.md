@@ -23,13 +23,8 @@ Passionate Full-Stack Developer specializing in Laravel and modern web technolog
 - 🌱 Learning advanced Laravel (Eloquent, Livewire, Inertia)
 - 👯 Open to collaborate on open-source web apps
 - 💬 Ask me about Laravel, PHP, full-stack dev
-- 📫 Reach me: azmaatam@example.com (update with real)
+- 📫 Reach me: azmaatammaghfuro@gmail.com
 - ⚡ Fun fact: Laravel lover since 2023!
-
-## 📊 GitHub Stats
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=azmaatam&show_icons=true&locale=en&theme=dark" alt="azmaatam stats" width="45%" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=azmaatam&theme=dark" alt="azmaatam streak" width="48%" />
 
 ## 📈 Activity Graph
 
